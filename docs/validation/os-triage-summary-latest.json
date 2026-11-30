@@ -1,9 +1,9 @@
 {
-  "advisories_total": 99,
+  "advisories_total": 100,
   "advisories_with_vendor_fix": 0,
-  "advisories_without_vendor_fix": 99,
+  "advisories_without_vendor_fix": 100,
   "artifact": "meridian:rescan",
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "image_os": {
     "Family": "debian",
     "Name": "13.8"
@@ -70,11 +70,11 @@
       "loaded_packages": [],
       "packages": [
         {
-          "installed_version": "1:4.17.4-2",
+          "installed_version": "1:4.17.4-2+deb13u1",
           "name": "login.defs"
         },
         {
-          "installed_version": "1:4.17.4-2",
+          "installed_version": "1:4.17.4-2+deb13u1",
           "name": "passwd"
         }
       ],
@@ -398,11 +398,11 @@
       "loaded_packages": [],
       "packages": [
         {
-          "installed_version": "1:4.17.4-2",
+          "installed_version": "1:4.17.4-2+deb13u1",
           "name": "login.defs"
         },
         {
-          "installed_version": "1:4.17.4-2",
+          "installed_version": "1:4.17.4-2+deb13u1",
           "name": "passwd"
         }
       ],
@@ -933,7 +933,7 @@
           "name": "libc6"
         }
       ],
-      "severity": "UNKNOWN",
+      "severity": "MEDIUM",
       "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-121757"
     },
     {
@@ -1042,6 +1042,31 @@
       ],
       "severity": "LOW",
       "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-126765"
+    },
+    {
+      "classification": "not-loaded",
+      "id": "CVE-2026-137898",
+      "loaded_packages": [],
+      "packages": [
+        {
+          "installed_version": "1.7.0-5",
+          "name": "libpam-modules"
+        },
+        {
+          "installed_version": "1.7.0-5",
+          "name": "libpam-modules-bin"
+        },
+        {
+          "installed_version": "1.7.0-5",
+          "name": "libpam-runtime"
+        },
+        {
+          "installed_version": "1.7.0-5",
+          "name": "libpam0g"
+        }
+      ],
+      "severity": "LOW",
+      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-137898"
     },
     {
       "classification": "not-loaded",
@@ -1188,20 +1213,16 @@
     },
     {
       "classification": "not-loaded",
-      "id": "CVE-2026-40228",
+      "id": "CVE-2026-40558",
       "loaded_packages": [],
       "packages": [
         {
-          "installed_version": "257.13-1~deb13u1",
-          "name": "libsystemd0"
-        },
-        {
-          "installed_version": "257.13-1~deb13u1",
-          "name": "libudev1"
+          "installed_version": "5.40.1-6+deb13u1",
+          "name": "perl-base"
         }
       ],
-      "severity": "LOW",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-40228"
+      "severity": "UNKNOWN",
+      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-40558"
     },
     {
       "classification": "loaded",
@@ -1583,6 +1604,29 @@
     },
     {
       "classification": "loaded",
+      "id": "CVE-2026-84785",
+      "loaded_packages": [
+        "libssl3t64"
+      ],
+      "packages": [
+        {
+          "installed_version": "3.5.9-1~deb13u1",
+          "name": "libssl3t64"
+        },
+        {
+          "installed_version": "3.5.9-1~deb13u1",
+          "name": "openssl"
+        },
+        {
+          "installed_version": "3.5.9-1~deb13u1",
+          "name": "openssl-provider-legacy"
+        }
+      ],
+      "severity": "MEDIUM",
+      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-84785"
+    },
+    {
+      "classification": "loaded",
       "id": "CVE-2026-84786",
       "loaded_packages": [
         "libssl3t64"
@@ -1892,11 +1936,11 @@
       "loaded_packages": [],
       "packages": [
         {
-          "installed_version": "1:4.17.4-2",
+          "installed_version": "1:4.17.4-2+deb13u1",
           "name": "login.defs"
         },
         {
-          "installed_version": "1:4.17.4-2",
+          "installed_version": "1:4.17.4-2+deb13u1",
           "name": "passwd"
         }
       ],
@@ -1915,30 +1959,13 @@
       ],
       "severity": "LOW",
       "vendor_tracker": "https://security-tracker.debian.org/tracker/TEMP-0841856-B18BAF"
-    },
-    {
-      "classification": "not-loaded",
-      "id": "TEMP-1154946-473926",
-      "loaded_packages": [],
-      "packages": [
-        {
-          "installed_version": "1:4.17.4-2",
-          "name": "login.defs"
-        },
-        {
-          "installed_version": "1:4.17.4-2",
-          "name": "passwd"
-        }
-      ],
-      "severity": "UNKNOWN",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/TEMP-1154946-473926"
     }
   ],
-  "unfixed_affecting_a_loaded_package": 41,
+  "unfixed_affecting_a_loaded_package": 42,
   "unfixed_by_severity": {
     "HIGH": 13,
     "LOW": 40,
-    "MEDIUM": 34,
-    "UNKNOWN": 12
+    "MEDIUM": 36,
+    "UNKNOWN": 11
   }
 }
