@@ -1,9 +1,9 @@
 {
-  "advisories_total": 100,
+  "advisories_total": 93,
   "advisories_with_vendor_fix": 0,
-  "advisories_without_vendor_fix": 100,
+  "advisories_without_vendor_fix": 93,
   "artifact": "meridian:rescan",
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "image_os": {
     "Family": "debian",
     "Name": "13.8"
@@ -557,75 +557,6 @@
     },
     {
       "classification": "loaded",
-      "id": "CVE-2026-107493",
-      "loaded_packages": [
-        "libssl3t64"
-      ],
-      "packages": [
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "libssl3t64"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl-provider-legacy"
-        }
-      ],
-      "severity": "LOW",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-107493"
-    },
-    {
-      "classification": "loaded",
-      "id": "CVE-2026-107494",
-      "loaded_packages": [
-        "libssl3t64"
-      ],
-      "packages": [
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "libssl3t64"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl-provider-legacy"
-        }
-      ],
-      "severity": "HIGH",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-107494"
-    },
-    {
-      "classification": "loaded",
-      "id": "CVE-2026-107496",
-      "loaded_packages": [
-        "libssl3t64"
-      ],
-      "packages": [
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "libssl3t64"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl-provider-legacy"
-        }
-      ],
-      "severity": "MEDIUM",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-107496"
-    },
-    {
-      "classification": "loaded",
       "id": "CVE-2026-114690",
       "loaded_packages": [
         "libgcc-s1",
@@ -878,43 +809,20 @@
       ],
       "packages": [
         {
-          "installed_version": "3.5.9-1~deb13u1",
+          "installed_version": "3.5.10-1~deb13u1",
           "name": "libssl3t64"
         },
         {
-          "installed_version": "3.5.9-1~deb13u1",
+          "installed_version": "3.5.10-1~deb13u1",
           "name": "openssl"
         },
         {
-          "installed_version": "3.5.9-1~deb13u1",
+          "installed_version": "3.5.10-1~deb13u1",
           "name": "openssl-provider-legacy"
         }
       ],
       "severity": "LOW",
       "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-121481"
-    },
-    {
-      "classification": "loaded",
-      "id": "CVE-2026-121482",
-      "loaded_packages": [
-        "libssl3t64"
-      ],
-      "packages": [
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "libssl3t64"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl-provider-legacy"
-        }
-      ],
-      "severity": "MEDIUM",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-121482"
     },
     {
       "classification": "loaded",
@@ -953,7 +861,7 @@
           "name": "libc6"
         }
       ],
-      "severity": "UNKNOWN",
+      "severity": "MEDIUM",
       "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-121758"
     },
     {
@@ -973,31 +881,8 @@
           "name": "libc6"
         }
       ],
-      "severity": "UNKNOWN",
+      "severity": "MEDIUM",
       "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-124024"
-    },
-    {
-      "classification": "loaded",
-      "id": "CVE-2026-124709",
-      "loaded_packages": [
-        "libssl3t64"
-      ],
-      "packages": [
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "libssl3t64"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl-provider-legacy"
-        }
-      ],
-      "severity": "HIGH",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-124709"
     },
     {
       "classification": "loaded",
@@ -1067,6 +952,32 @@
       ],
       "severity": "LOW",
       "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-137898"
+    },
+    {
+      "classification": "not-loaded",
+      "id": "CVE-2026-145576",
+      "loaded_packages": [],
+      "packages": [
+        {
+          "installed_version": "3.46.1-7+deb13u2",
+          "name": "libsqlite3-0"
+        }
+      ],
+      "severity": "UNKNOWN",
+      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-145576"
+    },
+    {
+      "classification": "not-loaded",
+      "id": "CVE-2026-145577",
+      "loaded_packages": [],
+      "packages": [
+        {
+          "installed_version": "3.46.1-7+deb13u2",
+          "name": "libsqlite3-0"
+        }
+      ],
+      "severity": "UNKNOWN",
+      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-145577"
     },
     {
       "classification": "not-loaded",
@@ -1189,29 +1100,6 @@
       "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-3184"
     },
     {
-      "classification": "loaded",
-      "id": "CVE-2026-35190",
-      "loaded_packages": [
-        "libssl3t64"
-      ],
-      "packages": [
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "libssl3t64"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl-provider-legacy"
-        }
-      ],
-      "severity": "MEDIUM",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-35190"
-    },
-    {
       "classification": "not-loaded",
       "id": "CVE-2026-40558",
       "loaded_packages": [],
@@ -1221,7 +1109,7 @@
           "name": "perl-base"
         }
       ],
-      "severity": "UNKNOWN",
+      "severity": "MEDIUM",
       "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-40558"
     },
     {
@@ -1603,98 +1491,6 @@
       "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-84243"
     },
     {
-      "classification": "loaded",
-      "id": "CVE-2026-84785",
-      "loaded_packages": [
-        "libssl3t64"
-      ],
-      "packages": [
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "libssl3t64"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl-provider-legacy"
-        }
-      ],
-      "severity": "MEDIUM",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-84785"
-    },
-    {
-      "classification": "loaded",
-      "id": "CVE-2026-84786",
-      "loaded_packages": [
-        "libssl3t64"
-      ],
-      "packages": [
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "libssl3t64"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl-provider-legacy"
-        }
-      ],
-      "severity": "MEDIUM",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-84786"
-    },
-    {
-      "classification": "loaded",
-      "id": "CVE-2026-88822",
-      "loaded_packages": [
-        "libssl3t64"
-      ],
-      "packages": [
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "libssl3t64"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl-provider-legacy"
-        }
-      ],
-      "severity": "LOW",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-88822"
-    },
-    {
-      "classification": "loaded",
-      "id": "CVE-2026-88823",
-      "loaded_packages": [
-        "libssl3t64"
-      ],
-      "packages": [
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "libssl3t64"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl-provider-legacy"
-        }
-      ],
-      "severity": "LOW",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-88823"
-    },
-    {
       "classification": "not-loaded",
       "id": "CVE-2026-91094",
       "loaded_packages": [],
@@ -1704,7 +1500,7 @@
           "name": "dpkg"
         }
       ],
-      "severity": "UNKNOWN",
+      "severity": "MEDIUM",
       "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-91094"
     },
     {
@@ -1752,15 +1548,15 @@
       ],
       "packages": [
         {
-          "installed_version": "3.5.9-1~deb13u1",
+          "installed_version": "3.5.10-1~deb13u1",
           "name": "libssl3t64"
         },
         {
-          "installed_version": "3.5.9-1~deb13u1",
+          "installed_version": "3.5.10-1~deb13u1",
           "name": "openssl"
         },
         {
-          "installed_version": "3.5.9-1~deb13u1",
+          "installed_version": "3.5.10-1~deb13u1",
           "name": "openssl-provider-legacy"
         }
       ],
@@ -1769,49 +1565,18 @@
     },
     {
       "classification": "loaded",
-      "id": "CVE-2026-95691",
+      "id": "TEMP-0000000-071C74",
       "loaded_packages": [
-        "libssl3t64"
+        "liblzma5"
       ],
       "packages": [
         {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "libssl3t64"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl-provider-legacy"
+          "installed_version": "5.8.1-1+deb13u2",
+          "name": "liblzma5"
         }
       ],
-      "severity": "MEDIUM",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-95691"
-    },
-    {
-      "classification": "loaded",
-      "id": "CVE-2026-95692",
-      "loaded_packages": [
-        "libssl3t64"
-      ],
-      "packages": [
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "libssl3t64"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl"
-        },
-        {
-          "installed_version": "3.5.9-1~deb13u1",
-          "name": "openssl-provider-legacy"
-        }
-      ],
-      "severity": "MEDIUM",
-      "vendor_tracker": "https://security-tracker.debian.org/tracker/CVE-2026-95692"
+      "severity": "UNKNOWN",
+      "vendor_tracker": "https://security-tracker.debian.org/tracker/TEMP-0000000-071C74"
     },
     {
       "classification": "not-loaded",
@@ -1853,6 +1618,21 @@
       "vendor_tracker": "https://security-tracker.debian.org/tracker/TEMP-0000000-43231F"
     },
     {
+      "classification": "loaded",
+      "id": "TEMP-0000000-6EAC3E",
+      "loaded_packages": [
+        "liblzma5"
+      ],
+      "packages": [
+        {
+          "installed_version": "5.8.1-1+deb13u2",
+          "name": "liblzma5"
+        }
+      ],
+      "severity": "UNKNOWN",
+      "vendor_tracker": "https://security-tracker.debian.org/tracker/TEMP-0000000-6EAC3E"
+    },
+    {
       "classification": "not-loaded",
       "id": "TEMP-0000000-AE2C66",
       "loaded_packages": [],
@@ -1864,6 +1644,21 @@
       ],
       "severity": "UNKNOWN",
       "vendor_tracker": "https://security-tracker.debian.org/tracker/TEMP-0000000-AE2C66"
+    },
+    {
+      "classification": "loaded",
+      "id": "TEMP-0000000-BA0480",
+      "loaded_packages": [
+        "liblzma5"
+      ],
+      "packages": [
+        {
+          "installed_version": "5.8.1-1+deb13u2",
+          "name": "liblzma5"
+        }
+      ],
+      "severity": "UNKNOWN",
+      "vendor_tracker": "https://security-tracker.debian.org/tracker/TEMP-0000000-BA0480"
     },
     {
       "classification": "not-loaded",
@@ -1961,11 +1756,11 @@
       "vendor_tracker": "https://security-tracker.debian.org/tracker/TEMP-0841856-B18BAF"
     }
   ],
-  "unfixed_affecting_a_loaded_package": 42,
+  "unfixed_affecting_a_loaded_package": 33,
   "unfixed_by_severity": {
-    "HIGH": 13,
-    "LOW": 40,
-    "MEDIUM": 36,
-    "UNKNOWN": 11
+    "HIGH": 11,
+    "LOW": 37,
+    "MEDIUM": 33,
+    "UNKNOWN": 12
   }
 }
