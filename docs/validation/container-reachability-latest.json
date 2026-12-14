@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "installed_package_count": 87,
   "installed_packages": [
     {
@@ -145,12 +145,12 @@
     {
       "arch": "amd64",
       "name": "libc-bin",
-      "version": "2.41-12+deb13u5"
+      "version": "2.41-12+deb13u6"
     },
     {
       "arch": "amd64",
       "name": "libc6",
-      "version": "2.41-12+deb13u5"
+      "version": "2.41-12+deb13u6"
     },
     {
       "arch": "amd64",

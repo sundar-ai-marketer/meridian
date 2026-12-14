@@ -4,7 +4,7 @@
 
 # Container OS advisory triage
 
-Generated: 2026-12-07. Review by: **2027-03-07**.
+Generated: 2026-12-14. Review by: **2027-03-14**.
 
 Image OS: debian 13.8. Scanned artifact: `meridian:rescan`.
 Sources: a full Trivy OS report of this image, summarised in `os-triage-summary-latest.json`; load evidence `container-reachability-latest.json` (probe ran on x86_64, Python 3.11.16, glibc 2.41).
@@ -31,10 +31,10 @@ Loaded packages: `libbz2-1.0`, `libc-bin`, `libc6`, `libffi8`, `libgcc-s1`, `lib
 | Severity | Affected package loaded | No affected package loaded | Total |
 | --- | ---: | ---: | ---: |
 | HIGH | 4 | 7 | 11 |
-| MEDIUM | 14 | 19 | 33 |
-| LOW | 12 | 25 | 37 |
-| UNKNOWN | 3 | 9 | 12 |
-| **Total** | **33** | **60** | **93** |
+| MEDIUM | 11 | 22 | 33 |
+| LOW | 10 | 25 | 35 |
+| UNKNOWN | 5 | 7 | 12 |
+| **Total** | **30** | **61** | **91** |
 
 No advisory in this scan has a vendor fix available. CI's gate on fixable high and critical findings is therefore not masking anything in this snapshot.
 
@@ -62,17 +62,18 @@ No advisory in this scan has a vendor fix available. CI's gate on fixable high a
 | `CVE-2026-114690` | `gcc-14-base`, `libgcc-s1`, `libstdc++6` | `libgcc-s1`, `libstdc++6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-114690) |
 | `CVE-2026-114691` | `gcc-14-base`, `libgcc-s1`, `libstdc++6` | `libgcc-s1`, `libstdc++6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-114691) |
 | `CVE-2026-115455` | `gcc-14-base`, `libgcc-s1`, `libstdc++6` | `libgcc-s1`, `libstdc++6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-115455) |
-| `CVE-2026-115819` | `libc-bin`, `libc6` | `libc-bin`, `libc6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-115819) |
 | `CVE-2026-119371` | `libsqlite3-0` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-119371) |
 | `CVE-2026-119372` | `libsqlite3-0` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-119372) |
 | `CVE-2026-119375` | `libsqlite3-0` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-119375) |
 | `CVE-2026-119376` | `libsqlite3-0` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-119376) |
 | `CVE-2026-119378` | `libsqlite3-0` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-119378) |
 | `CVE-2026-119591` | `libsqlite3-0` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-119591) |
-| `CVE-2026-121757` | `libc-bin`, `libc6` | `libc-bin`, `libc6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-121757) |
-| `CVE-2026-121758` | `libc-bin`, `libc6` | `libc-bin`, `libc6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-121758) |
-| `CVE-2026-124024` | `libc-bin`, `libc6` | `libc-bin`, `libc6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-124024) |
 | `CVE-2026-125709` | `gcc-14-base`, `libgcc-s1`, `libstdc++6` | `libgcc-s1`, `libstdc++6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-125709) |
+| `CVE-2026-145112` | `libc-bin`, `libc6` | `libc-bin`, `libc6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-145112) |
+| `CVE-2026-145576` | `libsqlite3-0` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-145576) |
+| `CVE-2026-145577` | `libsqlite3-0` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-145577) |
+| `CVE-2026-148636` | `perl-base` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-148636) |
+| `CVE-2026-148716` | `libc-bin`, `libc6` | `libc-bin`, `libc6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-148716) |
 | `CVE-2026-15059` | `libsystemd0`, `libudev1` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-15059) |
 | `CVE-2026-15534` | `perl-base` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-15534) |
 | `CVE-2026-18477` | `tar` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-18477) |
@@ -87,7 +88,6 @@ No advisory in this scan has a vendor fix available. CI's gate on fixable high a
 | `CVE-2026-54411` | `libpam-modules`, `libpam-modules-bin`, `libpam-runtime`, `libpam0g` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-54411) |
 | `CVE-2026-5704` | `tar` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-5704) |
 | `CVE-2026-82560` | `perl-base` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-82560) |
-| `CVE-2026-84243` | `libc-bin`, `libc6` | `libc-bin`, `libc6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-84243) |
 | `CVE-2026-91094` | `dpkg` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-91094) |
 | `CVE-2026-95619` | `gcc-14-base`, `libgcc-s1`, `libstdc++6` | `libgcc-s1`, `libstdc++6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-95619) |
 | `CVE-2026-95690` | `libssl3t64`, `openssl`, `openssl-provider-legacy` | `libssl3t64` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-95690) |
@@ -118,13 +118,11 @@ No advisory in this scan has a vendor fix available. CI's gate on fixable high a
 | `CVE-2025-5278` | `coreutils` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2025-5278) |
 | `CVE-2025-6141` | `libncursesw6`, `libtinfo6`, `ncurses-base`, `ncurses-bin` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2025-6141) |
 | `CVE-2025-70873` | `libsqlite3-0` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2025-70873) |
-| `CVE-2026-100290` | `libc-bin`, `libc6` | `libc-bin`, `libc6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-100290) |
 | `CVE-2026-102473` | `dash` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-102473) |
 | `CVE-2026-102474` | `dash` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-102474) |
 | `CVE-2026-115456` | `gcc-14-base`, `libgcc-s1`, `libstdc++6` | `libgcc-s1`, `libstdc++6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-115456) |
 | `CVE-2026-119377` | `libsqlite3-0` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-119377) |
 | `CVE-2026-121481` | `libssl3t64`, `openssl`, `openssl-provider-legacy` | `libssl3t64` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-121481) |
-| `CVE-2026-126765` | `libc-bin`, `libc6` | `libc-bin`, `libc6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-126765) |
 | `CVE-2026-137898` | `libpam-modules`, `libpam-modules-bin`, `libpam-runtime`, `libpam0g` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-137898) |
 | `CVE-2026-53910` | `diffutils` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-53910) |
 | `CVE-2026-56391` | `coreutils` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-56391) |
@@ -138,8 +136,8 @@ No advisory in this scan has a vendor fix available. CI's gate on fixable high a
 
 | Advisory | Affected packages | Loaded | Vendor tracker |
 | --- | --- | --- | --- |
-| `CVE-2026-145576` | `libsqlite3-0` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-145576) |
-| `CVE-2026-145577` | `libsqlite3-0` | none | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-145577) |
+| `CVE-2026-146837` | `libc-bin`, `libc6` | `libc-bin`, `libc6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-146837) |
+| `CVE-2026-146838` | `libc-bin`, `libc6` | `libc-bin`, `libc6` | [tracker](https://security-tracker.debian.org/tracker/CVE-2026-146838) |
 | `TEMP-0000000-071C74` | `liblzma5` | `liblzma5` | [tracker](https://security-tracker.debian.org/tracker/TEMP-0000000-071C74) |
 | `TEMP-0000000-402D17` | `libseccomp2` | none | [tracker](https://security-tracker.debian.org/tracker/TEMP-0000000-402D17) |
 | `TEMP-0000000-414660` | `libseccomp2` | none | [tracker](https://security-tracker.debian.org/tracker/TEMP-0000000-414660) |
